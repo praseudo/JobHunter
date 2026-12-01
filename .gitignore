@@ -1,0 +1,17 @@
+# Your personal data. Never commit these.
+resume.md
+my_facts.md
+applicant_details.yaml
+jobs_tracker*.xlsx
+~$*.xlsx
+last_run.json
+jds/
+applications/
+logs/
+*.docx
+
+# Python and macOS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

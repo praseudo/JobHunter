@@ -1,0 +1,37 @@
+# Answers Claude copies into application forms. Fill in the blanks once.
+# Leave a value empty ("") and Claude will stop and ask you instead of guessing.
+# setup.sh copies this file to applicant_details.yaml, which stays on your Mac
+# and is never committed (see .gitignore). Do not share it.
+
+full_name: ""
+given_name: ""
+middle_name: ""
+family_name: ""
+email: ""
+phone: ""
+current_city: ""
+address_line_1: ""
+postal_code: ""
+willing_to_relocate: ""
+linkedin_url: ""
+github_url: ""
+portfolio_or_blog_url: ""
+total_experience_years: ""
+current_company: ""
+current_title: ""
+notice_period: ""
+current_ctc: ""
+expected_ctc: ""
+date_available: ""
+work_authorization_india: ""
+needs_visa_sponsorship: ""
+citizenship: ""
+highest_education: ""
+how_did_you_hear: ""
+
+# Technical screening answers (add your own)
+aws_years: ""
+azure_years: ""
+kubernetes_years: ""
+scripting_languages: ""
+security_technologies: ""

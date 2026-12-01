@@ -1,0 +1,44 @@
+# ------------------------------------------------------------
+# Starter list of companies JobHunter checks every run. All of these were
+# confirmed working on 25 Nov 2026. Replace them with the companies YOU want. To add a company, see "Adding a company"
+# in the README, or open Claude Code here and type:  /add-company Razorpay
+#
+# Each company needs a type and an id:
+#   greenhouse       id = the word after job-boards.greenhouse.io/  (example: zscaler)
+#   lever            id = the word after jobs.lever.co/             (example: zeta)
+#   ashby            id = the word after jobs.ashbyhq.com/          (example: gainsight)
+#   smartrecruiters  id = the word after jobs.smartrecruiters.com/  (example: ServiceNow)
+#   workday          url = the careers page, like https://acme.wd5.myworkdayjobs.com/careers
+# ------------------------------------------------------------
+
+companies:
+  # Greenhouse
+  - {name: Zscaler,        type: greenhouse, id: zscaler}
+  - {name: Okta,           type: greenhouse, id: okta}
+  - {name: Databricks,     type: greenhouse, id: databricks}
+  - {name: Netskope,       type: greenhouse, id: netskope}
+  - {name: HighRadius,     type: greenhouse, id: highradius}
+  - {name: Zenoti,         type: greenhouse, id: zenoti}
+  - {name: Stripe,         type: greenhouse, id: stripe}
+  - {name: Twilio,         type: greenhouse, id: twilio}
+  - {name: Bugcrowd,       type: greenhouse, id: bugcrowd}
+
+  # Lever
+  - {name: Zeta,           type: lever, id: zeta}
+
+  # Ashby
+  - {name: Gainsight,      type: ashby, id: gainsight}
+  - {name: Tekion,         type: ashby, id: tekion}
+
+  # SmartRecruiters (the id is case-sensitive)
+  - {name: ServiceNow,     type: smartrecruiters, id: ServiceNow}
+  - {name: Freshworks,     type: smartrecruiters, id: Freshworks}
+  - {name: PhonePe,        type: smartrecruiters, id: PHONEPELIMITED}
+  - {name: Swiggy,         type: smartrecruiters, id: SWIGGY}
+
+  # Workday (paste the careers page address)
+  - {name: F5,             type: workday, url: "https://ffive.wd5.myworkdayjobs.com/f5jobs"}
+  - {name: Walmart Global Tech, type: workday, url: "https://walmart.wd504.myworkdayjobs.com/WalmartExternal"}
+  - {name: PayPal,         type: workday, url: "https://paypal.wd1.myworkdayjobs.com/jobs"}
+  - {name: S&P Global,     type: workday, url: "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"}
+  - {name: Thomson Reuters, type: workday, url: "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"}

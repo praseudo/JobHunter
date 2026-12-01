@@ -1,0 +1,94 @@
+# ------------------------------------------------------------
+# JobHunter settings. Edit the words on the right, keep the layout.
+# The values below are an EXAMPLE for a product security job search in
+# Hyderabad and Bengaluru. Change titles, cities and keywords to your own.
+# Lines starting with # are notes and are ignored.
+# ------------------------------------------------------------
+
+# How many days back to look. 30 for your very first run, then 3 for daily runs.
+# You can also override this when you run it:  python job_hunter.py --days 30
+days_back: 3
+
+# A job is kept only if its TITLE contains at least one of these words.
+title_must_include:
+  - product security
+  - application security
+  - appsec
+  - security architect
+  - security architecture
+  - product security engineering
+  - offensive security
+  - psirt
+  - devsecops
+  - web application security
+
+# A job is dropped if its TITLE contains any of these words.
+title_must_not_include:
+  - intern
+  - internship
+  - sales
+  - account executive
+  - account manager
+  - recruiter
+  - marketing
+  - solution consultant
+  - solutions consultant
+  - pre-sales
+  - presales
+  - business analyst
+
+# A job is kept only if its LOCATION mentions one of these places.
+locations:
+  - hyderabad
+  - secunderabad
+  - bengaluru
+  - bangalore
+
+# Also keep remote jobs, but only when the location also says India.
+include_remote_india: true
+
+# Extra job boards through the free JobSpy library (Naukri, LinkedIn, Indeed).
+# These results come from job boards, not company sites, so the tracker marks them
+# "Check on company site". Set use_job_boards to false if they cause errors.
+use_job_boards: true
+job_boards:
+  - naukri
+  - indeed
+  - linkedin
+job_board_searches:
+  - product security
+  - application security
+  - security architect
+job_board_cities:
+  - Hyderabad
+  - Bengaluru
+results_per_search: 15
+
+# Words from your profile. Each one found in a job description adds to the match score.
+profile_keywords:
+  - threat model
+  - stride
+  - secure sdlc
+  - architecture review
+  - penetration test
+  - pentest
+  - api security
+  - owasp
+  - asvs
+  - samm
+  - devsecops
+  - sast
+  - dast
+  - cloud security
+  - aws
+  - azure
+  - kubernetes
+  - vulnerability management
+  - bug bounty
+  - ai security
+  - llm
+  - iso 27001
+  - soc 2
+  - mentor
+  - lead
+  - manager
