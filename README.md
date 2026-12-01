@@ -4,7 +4,7 @@ Find fresh jobs on company career pages every morning, tailor your resume for ea
 
 No paid job tools. No scraping credits. It runs on your own Mac.
 
-[![Watch the full setup video on YouTube](docs/thumbnail.jpg)](YOUR_VIDEO_LINK)
+[![Watch the full setup video on YouTube](docs/thumbnail.jpg)]([YOUR_VIDEO_LINK](https://www.youtube.com/watch?v=94B8MHY-En4))
 
 ▶️ **[Watch the full setup video on YouTube](YOUR_VIDEO_LINK)**. It covers the setup, the first run, `/tailor` and `/apply` step by step.
 
@@ -110,7 +110,7 @@ examples/            templates for your private files
 Built by Prasanth Reddy Namilikonda for the **DeDefence** YouTube channel.
 If it helped you land interviews, star the repo and share the video with a friend who is job hunting.
 
-[![Watch on YouTube](https://img.shields.io/badge/Watch%20the%20setup%20video-YouTube-red?logo=youtube)](YOUR_VIDEO_LINK)
+[![Watch on YouTube](https://img.shields.io/badge/Watch%20the%20setup%20video-YouTube-red?logo=youtube)]([YOUR_VIDEO_LINK](https://www.youtube.com/watch?v=94B8MHY-En4))
 
 ## License
 
