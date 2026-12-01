@@ -6,7 +6,7 @@ No paid job tools. No scraping credits. It runs on your own Mac.
 
 [![Watch the full setup video on YouTube](docs/thumbnail.jpg)]([https://www.youtube.com/watch?v=94B8MHY-En4])
 
-▶️ **[Watch the full setup video on YouTube]([YOUR_VIDEO_LINK](https://www.youtube.com/watch?v=94B8MHY-En4))**. It covers the setup, the first run, `/tailor` and `/apply` step by step.
+▶️ **[Watch the full setup video on YouTube](https://www.youtube.com/watch?v=94B8MHY-En4)**. It covers the setup, the first run, `/tailor` and `/apply` step by step.
 
 ---
 
